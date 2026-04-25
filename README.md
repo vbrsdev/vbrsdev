@@ -1,60 +1,51 @@
-<h1 align="center">🚀 Vitória Silva</h1>
+<h1 align="center">🌷 Vitória Silva 🌷</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=28&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;.NET+%7C+Angular+%7C+React;Cloud+%7C+Microservices+%7C+DevOps;Kafka+%7C+RabbitMQ+%7C+Redis;Always+building+scalable+solutions" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&size=28&center=true&vCenter=true&width=800&lines=Backend+Developer;.NET+%7C+C%23%0A+%7C+GIT;Banco+de+Dados+%7C+Docker+%7C+API+REST;" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vbrsdev&color=pink&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=vbrsdev&color=blue&style=flat-square" />
 </p>
 
 ---
 
 ## 💻 Sobre mim
 
-🔥 Desenvolvedor Full Stack com foco em **sistemas escaláveis, distribuídos e de alta performance**
+🔥 Desenvolvedora Back-end com foco em **.NET, API RESTFUL, GIT**
 
-💡 Especialista em:
+💡 Interesse em:
 
-* APIs robustas com **.NET Core**
-* Frontend moderno (**Angular & React**)
-* Integração de sistemas e mensageria
-* CI/CD e automação com **Azure Pipelines e GitHub Actions**
+* APIs com **.NET Core**
+* Desenvolvimento WEB
 
 ---
 
 ## 🧠 Stack Tecnológica
 
-### 🚀 Frontend
+### ⚙️ Frontend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,react,js,html,css,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
 ### ⚙️ Backend
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet" />
+  <img src="https://skillicons.dev/icons?i=dotnet,cs,php" />
 </p>
+
+### ⚙️ Ferramentas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio" />
+</p>
+
 
 ### 🛢️ Banco de Dados
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,redis" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-</p>
-
-### ☁️ DevOps & Cloud
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,azure" />
-</p>
-
-### 🔄 Mensageria
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Kafka-000000?style=for-the-badge&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=mysql" />
 </p>
 
 ---
@@ -74,23 +65,6 @@
   <img src="https://streak-stats.demolab.com?user=vbrsdev&theme=tokyonight&hide_border=true" />
 </p>
 
----
-
-## 🏆 Conquistas
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vbrsdev&theme=tokyonight&no-frame=true&margin-w=15" />
-</p>
-
----
-
-## 🚀 Projetos em Destaque
-
-🔹 Em breve adicionarei projetos públicos com foco em:
-
-* Microserviços
-* Arquitetura escalável
-* Integração com mensageria
 
 ---
 
@@ -106,18 +80,17 @@
 
 ## ⚡ Diferenciais
 
-✔️ Sistemas distribuídos e escaláveis
-✔️ Arquitetura orientada a microserviços
-✔️ Alta experiência com mensageria (Kafka / RabbitMQ)
-✔️ CI/CD e automação de deploy
-✔️ Foco em performance e boas práticas
+✔️ Inglês fluente
+✔️ English Teacher
+✔️ Bacharelado em Sistemas de Informação (em andamento)
+✔️ Google Workspace
 
 ---
 
 ## 🧠 Filosofia
 
 ```text
-"Arquitetura sólida + código limpo = software escalável"
+"O importante não é ser bom de primeira, é não desistir até ficar bom."
 ```
 
 ---
